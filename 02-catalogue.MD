@@ -171,4 +171,4 @@ show collections
 Get the items in collection
 ```
 db.products.find()
-```
+```_ 

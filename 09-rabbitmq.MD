@@ -74,3 +74,4 @@ rabbitmqctl set_permissions -p / roboshop ".*" ".*" ".*"
 ```
 
 
+

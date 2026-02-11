@@ -129,3 +129,4 @@ Restart Nginx Service to load the changes of the configuration.
 ```shell 
 systemctl restart nginx 
 ```
+
